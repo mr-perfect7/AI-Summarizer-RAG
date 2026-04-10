@@ -1,0 +1,83 @@
+# Core LLM + LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mistralai
+langchain-groq
+
+# Vector Databases
+chromadb
+faiss-cpu
+pinecone-client
+weaviate-client
+
+# Embeddings
+sentence-transformers
+openai
+tiktoken
+
+# Document Loaders & Parsing
+pypdf
+pdfminer.six
+unstructured
+beautifulsoup4
+lxml
+
+# Text Processing
+nltk
+spacy
+
+# API & Backend
+fastapi
+uvicorn
+python-dotenv
+requests
+
+# Data Handling
+pandas
+numpy
+
+# File Handling
+python-multipart
+
+# Async Support
+aiohttp
+httpx
+
+# Logging & Utilities
+loguru
+tqdm
+
+# Optional UI (if needed)
+streamlit
+gradio
+
+# Tokenizers & Transformers
+transformers
+accelerate
+
+# Database (optional for metadata storage)
+sqlalchemy
+
+# Testing
+pytest
+
+# Optional: Redis for caching
+redis
+
+# Optional: Celery for background jobs
+celery
+
+# Optional: HuggingFace Hub
+huggingface-hub
+
+# Optional: OCR (if working with images/docs)
+pytesseract
+Pillow
+
+# Optional: Audio (if multimodal RAG)
+whisper
+
+# Optional: Evaluation
+ragas
